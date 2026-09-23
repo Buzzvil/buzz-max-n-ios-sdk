@@ -54,6 +54,6 @@ let package = Package(
             ],
             path: "spm/BuzzMaxNRewardedSupport"
         ),
-        .binaryTarget(name: "BuzzMaxN", url: "https://storage.googleapis.com/buzzvil-client-app/buzz-max-ios/BuzzMaxN/1.0.0/BuzzMaxN-1.0.0.xcframework.zip", checksum: "73382aa009b5c5d114c9be5ac9dea1001fd8d92f0badcf4b9e574eb5d4165cf0")
+        .binaryTarget(name: "BuzzMaxN", url: "https://storage.googleapis.com/buzzvil-client-app/buzz-max-ios/BuzzMaxN/1.0.1/BuzzMaxN-1.0.1.xcframework.zip", checksum: "eea24921828bc1288f699f832b7414eee8aecd7ef06df9bc6b9f62b7fc00bb1c")
     ]
 )
