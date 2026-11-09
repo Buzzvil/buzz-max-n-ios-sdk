@@ -12,8 +12,7 @@ import PackageDescription
 // 무는 것과 같은 성질이다. 그래서 어느 제품을 골라도 BuzzMaxNRewardedAd 를
 // 포함한 전 클래스가 존재한다.
 //
-// 벤더 rewardedSupport 는 standardSupport 만 딛는다(추가분 0) — CocoaPods 의
-// Rewarded ⊃ Standard 와 같은 관계이며 여기서도 그대로 미러한다.
+// 벤더 rewardedSupport 는 standardSupport 에 의존한다.
 //
 // 주의: 벤더 SPM 은 서드파티 SDK 를 exact 로 못박는다. 소비자가 같은 SDK 를
 // 다른 버전으로 쓰면 resolve 가 실패한다.
@@ -54,6 +53,6 @@ let package = Package(
             ],
             path: "spm/BuzzMaxNRewardedSupport"
         ),
-        .binaryTarget(name: "BuzzMaxN", url: "https://storage.googleapis.com/buzzvil-client-app/buzz-max-ios/BuzzMaxN/1.0.1/BuzzMaxN-1.0.1.xcframework.zip", checksum: "eea24921828bc1288f699f832b7414eee8aecd7ef06df9bc6b9f62b7fc00bb1c")
+        .binaryTarget(name: "BuzzMaxN", url: "https://storage.googleapis.com/buzzvil-client-app/buzz-max-ios/BuzzMaxN/1.0.2/BuzzMaxN-1.0.2.xcframework.zip", checksum: "d671e7d7f303663c0eee8ad0c99fcdad2b928fe6212c2f919a65dca6fe6acf2e")
     ]
 )
