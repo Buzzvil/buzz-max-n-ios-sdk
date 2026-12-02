@@ -19,14 +19,14 @@ import PackageDescription
 
 let package = Package(
     name: "BuzzMaxN",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(name: "BuzzMaxN", targets: ["BuzzMaxNStandardSupport"]),
         .library(name: "BuzzMaxN-Native", targets: ["BuzzMaxNNativeSupport"]),
         .library(name: "BuzzMaxN-Rewarded", targets: ["BuzzMaxNRewardedSupport"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/adxcorp/ADXLibrary_iOS_Release.git", exact: "2.9.0"),
+        .package(url: "https://github.com/adxcorp/ADXLibrary_iOS_Release.git", exact: "2.9.2"),
     ],
     targets: [
         .target(
@@ -53,6 +53,6 @@ let package = Package(
             ],
             path: "spm/BuzzMaxNRewardedSupport"
         ),
-        .binaryTarget(name: "BuzzMaxN", url: "https://storage.googleapis.com/buzzvil-client-app/buzz-max-ios/BuzzMaxN/1.0.2/BuzzMaxN-1.0.2.xcframework.zip", checksum: "d671e7d7f303663c0eee8ad0c99fcdad2b928fe6212c2f919a65dca6fe6acf2e")
+        .binaryTarget(name: "BuzzMaxN", url: "https://storage.googleapis.com/buzzvil-client-app/buzz-max-ios/BuzzMaxN/1.0.3/BuzzMaxN-1.0.3.xcframework.zip", checksum: "9dbc03618c69425cf85af864245c7cd5f045e9eceb55dd345f9052c34da8d779")
     ]
 )
